@@ -48,3 +48,45 @@ curl -sL https://almikdev.github.io/HPDE-Repo/quick-install.sh | bash
 1. Перезагрузите компьютер или выйдите из текущего сеанса.
 2. На экране входа нажмите на своё имя пользователя.
 3. В правом нижнем углу нажмите на значок шестерёнки и выберите **HFDE**.
+
++ Fastfetch:
++ mkdir -p ~/.config/fastfetch
+cat << 'EOF' > ~/.config/fastfetch/config.jsonc
+{
+  "$schema": "https://github.com",
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    "display",
+    {
+      "type": "de",
+      "key": "DE",
+      "format": "HPDE"
+    },
+    "wm",
+    "wmtheme",
+    "theme",
+    "icons",
+    "font",
+    "cursor",
+    "terminal",
+    "terminalfont",
+    "cpu",
+    "gpu",
+    "memory",
+    "swap",
+    "disk",
+    "localip",
+    "battery",
+    "locale",
+    "break",
+    "colors"
+  ]
+}
+EOF
